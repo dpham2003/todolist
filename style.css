@@ -1,0 +1,127 @@
+:root {
+  --dark-blue: #0b5908;
+  --green: #90feb5;
+  --action-color: #2cef21;
+}
+
+* {
+  box-sizing: border-box;
+  border-radius: 30px;
+}
+
+body {
+    font-family: ''Roboto', Arial', sans-serif;
+    background-color: #6af5b4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding-top: 50px;
+}
+.container {
+    background-color: #a1e7c4;
+    position: absolute;
+    top: 50%;            
+    left: 50%;
+    cursor: grab;
+    transform: translate(-50%, -50%);
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgba(2, 2, 2, 1);
+    width: 50%;
+    max-width: 400px;
+    user-select: none;  
+}
+.container:active {
+  cursor: grabbing;
+}
+h1 {
+    font-family: 'Blippo', fantasy;
+    padding: 1%;
+    text-align: center;
+    color: #1d3a23;                            
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+
+.input-group {
+    display: flex;
+    margin-bottom: 20px;
+    justify-content: center;
+    gap: 10px;
+    
+    
+}
+
+#task {
+    flex: 1;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+#addBtn {
+     background-color: var(--dark-blue);
+     border: none;
+     color: #fff;
+     font-size: 10px;
+     font-weight: 500;
+     letter-spacing: 1px;
+     padding: 15px 30px;
+     text-transform: uppercase;
+     transition: all 0.2s ease-out;
+     cursor: pointer;
+}
+
+#addBtn:hover {
+    background-color: var(--action-color);
+    color: #061006;       
+}
+#addBtn:active {
+    transform: scale(0.95);
+}
+#tasklist {
+    list-style-type: none;
+    padding: 10;
+}
+#tasklist li {
+    background-color: #ffffff;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+
+.delete-btn {
+    background-color: #e71308;
+    border: none;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin: 0px 90px;
+    cursor: pointer;
+    font-size: 14px;
+}
+.delete-btn:hover {
+    background-color: #fa473d;
+}
+
+
+#clearAll {
+    margin-top: 15px;
+    width: 100%;
+    padding: 10px;
+    border: none;
+    background-color: #0f7a22;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#clearAll:hover {
+    background-color: #dc4733;
+}
